@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lgtosd"
+version = "1.0.0"
+description = "LGT-OSD: lightweight Graph Transformer with energy-based open-set distillation for cross-domain intrusion detection on edge gateways"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Venkatesh R" }, { name = "Kumareshan N" }]
+dependencies = ["numpy", "scipy", "pandas", "pyarrow", "scikit-learn", "xgboost", "torch", "onnx", "onnxruntime",
+                "pyyaml", "matplotlib"]
+
+[project.optional-dependencies]
+meter = ["nfstream>=6.5"]
+tflite = ["onnx2tf", "tensorflow"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["lgtosd*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::UserWarning"]

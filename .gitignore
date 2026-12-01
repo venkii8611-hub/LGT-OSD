@@ -1,0 +1,13 @@
+# generated artefacts (large; regenerate with the scripts)
+data/
+runs/
+results/
+*.onnx
+*.tflite
+*.pt
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/

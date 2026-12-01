@@ -1,0 +1,17 @@
+# Training and evaluation workstation (Python >= 3.10)
+numpy>=1.26
+scipy>=1.11
+pandas>=2.1
+pyarrow>=14
+scikit-learn>=1.4
+xgboost>=2.0
+torch>=2.2
+onnx>=1.15
+onnxruntime>=1.17
+pyyaml>=6.0
+matplotlib>=3.8
+pytest>=7.4
+nfstream>=6.5          # flow regeneration from packet captures (Section 5.1); needs libpcap
+# optional
+# optuna>=3.5          # hyperparameter search for the baselines (Section 5.4)
+# onnx2tf tensorflow   # TensorFlow Lite INT8 export for the Raspberry Pi (03_train_lgt.py --tflite)

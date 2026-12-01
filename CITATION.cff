@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "LGT-OSD: lightweight Graph Transformer with energy-based open-set distillation for cross-domain intrusion detection on edge gateways"
+authors:
+  - family-names: R
+    given-names: Venkatesh
+  - family-names: N
+    given-names: Kumareshan
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Lightweight Graph Transformer with Energy Based Open Set Distillation for Cross Domain Intrusion Detection on Edge Gateways"
+  authors:
+    - family-names: R
+      given-names: Venkatesh
+    - family-names: N
+      given-names: Kumareshan
+  journal: "Discover Computing"
+  year: 2026
+  notes: "Under review"

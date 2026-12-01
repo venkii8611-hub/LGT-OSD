@@ -1,0 +1,7 @@
+# Minimal runtime for the gateway (Raspberry Pi 4B / Jetson Orin NX). No PyTorch, pandas or scikit-learn.
+numpy>=1.26
+pyyaml>=6.0
+nfstream>=6.5
+# one of:
+tflite-runtime>=2.14 ; platform_machine == "aarch64"
+onnxruntime>=1.17    ; platform_machine != "aarch64"
